@@ -16,11 +16,11 @@ For e.g, If a user clicks Influencer button, then that user will be marked as In
 
 After clicking on Influencer or Advertiser button user lands on Login Page.
 
-![Login](https://github.com/be-nazil/Adgram/blob/master/ss_login.png)
+![Login](https://github.com/be-nazil/Adgram/blob/master/ss_login.jpg)
 
 If user has created account already then he can login or else he/she must register in order to login.
 
-![Registration](https://github.com/be-nazil/Adgram/blob/master/ss_reg.png)
+![Registration](https://github.com/be-nazil/Adgram/blob/master/ss_reg.jpg)
 
 When user hits the Login button it will redirect user to the Feed Activity, where an Influencer will be able to see the ads posted by Advertiser and 
 the advertiser will be able to see Influencers profile details.
