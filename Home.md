@@ -18,6 +18,10 @@ After clicking on Influencer or Advertiser button user lands on Login Page.
 
 ![Login](https://github.com/be-nazil/Adgram/blob/master/ss_login.jpg)
 
+One can also register using Instagram login
+
+![Instagram Login](https://github.com/be-nazil/Adgram/blob/master/insta_login.jpg)
+
 If user has created account already then he can login or else he/she must register in order to login.
 
 ![Registration](https://github.com/be-nazil/Adgram/blob/master/ss_reg.jpg)
@@ -27,7 +31,11 @@ the advertiser will be able to see Influencers profile details as shown below.
 
 Influencers Feed
 
+![Influencers Feed](https://github.com/be-nazil/Adgram/blob/master/influencer_feed.jpg)
+
 Advertisers Feed
+
+![Advertisers Feed](https://github.com/be-nazil/Adgram/blob/master/advertisers_feed.jpg)
 
 Advertiser can also post ads which will be seen to Influencers.
 
