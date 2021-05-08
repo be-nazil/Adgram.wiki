@@ -23,7 +23,11 @@ If user has created account already then he can login or else he/she must regist
 ![Registration](https://github.com/be-nazil/Adgram/blob/master/ss_reg.jpg)
 
 When user hits the Login button it will redirect user to the Feed Activity, where an Influencer will be able to see the ads posted by Advertiser and 
-the advertiser will be able to see Influencers profile details.
+the advertiser will be able to see Influencers profile details as shown below.
+
+Influencers Feed
+
+Advertisers Feed
 
 Advertiser can also post ads which will be seen to Influencers.
 
